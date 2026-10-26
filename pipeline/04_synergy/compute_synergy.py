@@ -33,8 +33,13 @@ L2P  = B / "GPCRactDB/results/denovo/synergpcr_annotation_L2.csv"
 L3P  = B / "GPCRactDB/results/denovo/synergpcr_annotation_L3.csv"
 V3   = B / "Output/NAR/Tables/synergy_stats_v3.csv"   # cross-check only
 
-L2_T, L3_T = 0.40, 0.97
-N_REPS, SEED = 10_000, 0
+# Operating point, binder gate and Monte Carlo settings live in pipeline/config.py.
+# NOTE: FILE 3 below applies the confidence threshold only (no binder gate), which reproduces the
+# earlier WebExport_v2 values (198 / 3,920 baseline-pool cells).  The released, binder-gated
+# three-point table (binding_prob >= BINDER_GATE_MIN_PROB) is produced by
+# 05_gpcract_integration/three_point_gated.py.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from config import L2_T, L3_T, N_REPS, SEED, BINDER_GATE_MIN_PROB  # noqa: E402,F401
 MOA_MAP = {"Agonist": "ag", "Partial Agonist": "ag", "PAM": "ag", "Antagonist": "an",
            "Inverse Agonist": "an", "NAM": "an", "Inactive": "inact"}
 
