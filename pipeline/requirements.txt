@@ -22,6 +22,10 @@ statsmodels==0.14.5           # proportion_confint(..., method="wilson")
 scipy==1.13.1                 # Fisher exact test (MoA concordance)
 scikit-learn==1.6.1           # balanced_accuracy_score (GPCRact clinical BACC)
 
+# --- reproduce/ (tests against the published numbers) ---
+PyYAML==6.0.2                 # reproduce/reproduce.yaml
+pytest==8.4.2                 # python -m pytest reproduce/tests
+
 # --- Tier 2 stages: LLM annotation (02_llm_annotation/) ---
 google-generativeai==0.8.6    # deprecated upstream; pinned to what was used
 tqdm==4.67.1
