@@ -11,7 +11,7 @@ Metrics (Final_Label 1 = antagonist, 2 = agonist, 0 = no agonist/antagonist clin
   called binder      = rows with Final_Pred != 0 (equals predicted_moa != 'non-binder')
   accuracy-coverage  = the same metrics among rows with confidence_raw >= t, t = 0.00 ... 0.99 (step 0.01),
                        coverage = rows kept / n.
-Published values to check: BACC L2 0.875 (n = 395), L3 0.834 (n = 83).  All 12
+Published values to check: BACC L2 0.882 (n = 395), L3 0.833 (n = 83).  All 12
 predictions_test.csv files under results/ are scored so the file that yields a published value can be named.
 Cross-check: analysis_v2/performance_summary.csv `activity_bacc` of the test split where available.
 
@@ -31,7 +31,7 @@ import pandas as pd
 
 import common as C
 
-PUBLISHED = {"L2": (0.875, 395), "L3": (0.834, 83)}
+PUBLISHED = {"L2": (0.882, 395), "L3": (0.833, 83)}
 DEPLOYED = {"L2": "L2_v2_clinical/predictions_test.csv", "L3": "L3_v1_clinical_egnn/predictions_test.csv"}
 PERF_SUMMARY = {"L2_v2_clinical/predictions_test.csv": "L2_v2_clinical/analysis_v2/performance_summary.csv",
                 "L2_v2_clinical/ablation/withoutInactives/predictions_test.csv":

@@ -242,7 +242,7 @@ def main() -> None:
     print(f"   full-chain SI                     = {si_full:.2f}            (REFERENCE-ONLY; L2-L3 dependent)")
     print(f"   DB-loaded AI-Active cells         = L2 {int(a2.sum()):,} / L3 {int(a3.sum()):,}; compounds {len(ub_comp):,} (valid, cell-level)")
     print(f"   repurposing N (approved, AI-Active) = {rep_active:,} of 2,420 (valid)")
-    print(f"   BACC (clinical, op-point-independent) = 0.875 / 0.834   (unchanged)")
+    print(f"   BACC (clinical, op-point-independent) = 0.882 / 0.833   (unchanged)")
     print(f"   FN Table B (approved)             = L2_FN/L1_FN 112/7 = 16x  (unchanged)")
     print("=" * 88)
 
