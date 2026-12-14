@@ -36,6 +36,16 @@ python -m pytest reproduce/tests
 
 A test whose input files are not present is **skipped**, not failed.
 
+**Which script produces the retained GPCRact predictions.** The retained set of
+`gpcract_predictions.csv` (366,797 rows; 104,641 retained cells, 151 targets, 59,888 compounds) is
+produced by `pipeline/07_derived_views/tier_filter.py` (checked by `r2_tier_filter.py`). Run with
+`compound_chain_summary.csv`, `target_lookup_filled.csv` and the GPCRact outputs
+`synergpcr_annotation_L2.csv` / `synergpcr_annotation_L3.csv`, it reproduces `is_retained`, `tier`,
+`removed_reason` and `evidenced_families` for all 366,797 rows. The two annotation files (all-pair GPCRact
+predictions) are **not part of the Zenodo release** and are available from the authors on request,
+so this re-derivation needs them in addition to the archive; from the archive alone only the released retained set can be checked
+(`tests/test_zenodo_release.py`).
+
 * **With the Zenodo files only** (`SYNERGPCR_BASE` pointing at the unpacked archive):
   `tests/test_zenodo_release.py` runs completely — md5 of each archive file, the size of the pair
   table, the retained set of `gpcract_predictions.csv` (104,641 retained cells, 151 targets,
