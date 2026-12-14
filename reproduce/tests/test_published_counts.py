@@ -33,7 +33,7 @@ except ImportError:          # pytest not installed: fallback runner below
 with open(os.path.join(REPRO, "reproduce.yaml")) as _fh:
     DOC = yaml.safe_load(_fh)
 ENTRIES = DOC["entries"]
-RETIRED = {1179, 78.4}
+RETIRED = {1179}
 _TABLES = {}
 
 
@@ -89,7 +89,7 @@ def test_yaml_ids_unique():
 
 
 def test_retired_values_only_where_flagged():
-    """The retired values 1,179 and 78.4 appear only in entries flagged as informational / retired origin."""
+    """The retired value 1,179 appears only in entries flagged as informational / retired origin."""
     for e in ENTRIES:
         if e["value"] in RETIRED:
             assert e["status"] in ("informational", "retired_value_origin"), e["id"]

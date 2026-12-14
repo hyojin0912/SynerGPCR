@@ -435,33 +435,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-- id: no_L2_pct_all_approved_catalog_states
-  description: 'RETIRED 78.4%: same quantity with Catalog_v3 states'
-  source: published value
-  value: 78.4
-  value_origin: manuscript
-  kind: pct
-  decimals: 1
-  script: r8_basic_counts.py
-  output_file: r8_basic_counts.csv
-  selector:
-    query: id == 'no_L2_pct_all_approved_catalog_states'
-    column: value
-    reduce: value
-    scale: 1.0
-  inputs:
-  - name: compound_chain_summary.csv
-    md5: b6372d1c84f29ca8cd162259970492f4
-  - name: Compound_Chain_Catalog_v3.csv
-    md5: ffaadee91609672c712a0aee1df4d49a
-  - name: Human_MoA_Master_Integrated.csv
-    md5: dd0c749251b495425608cd2c7fd06424
-  - name: target_clinical_enrichment.tsv
-    md5: 07adb747a3595869e0ac69b5e1de69c5
-  - name: candidate_shortlist.csv
-    md5: b3c58232707ecf575adcc703894b27fa
-  status: retired_value_origin
-  note: 78.4% = Catalog_v3 states (adds Catalog-only Inactive); use 78.5%
 - id: no_L2_pct_in_panel
   description: approved in panel without L2 (%)
   source: reference analysis

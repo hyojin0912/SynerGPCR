@@ -72,8 +72,6 @@ def dataset_entries():
     r8("no_L2_pct_all_approved", "approved drugs without L2 data, pair-table states (%)", 78.5, "pct", 1,
        note="denominator includes 1,488 compounds with no GPCR record")
     r8("no_L3_pct_all_approved", "approved drugs without L3 data (%)", 96.2, "pct", 1)
-    r8("no_L2_pct_all_approved_catalog_states", "RETIRED 78.4%: same quantity with Catalog_v3 states", 78.4, "pct", 1,
-       status="retired_value_origin", note="78.4% = Catalog_v3 states (adds Catalog-only Inactive); use 78.5%")
     r8("no_L2_pct_in_panel", "approved in panel without L2 (%)", 44.2, "pct", 1, source="reference analysis", origin="reference analysis output")
     r8("no_L3_pct_in_panel", "approved in panel without L3 (%)", 90.1, "pct", 1, source="reference analysis", origin="reference analysis output")
     r8("approved_clinical_target_600_n", "approved with a curated clinical target among the 600", 979,

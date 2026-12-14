@@ -11,8 +11,7 @@ Definitions:
   approved scope: all 2,420; in panel (= has a pair row) 932; with a curated clinical target among the 600
     GPCRs (a row in Human_MoA_Master_Integrated at one of the 600 targets) 979 .
   no L2 / no L3 = approved compound without a Tested state at that layer (pair-table states, primary).
-    The Catalog_v3 variant (adds Catalog-only Inactive states) is written as `*_catalog_states` and is the
-    origin of the retired value 78.4%.
+    The Catalog_v3 variant (adds Catalog-only Inactive states) is also written, as `*_catalog_states`.
   L2-L3 dependency = 2x2 Active(L2) x Active(L3) among compounds tested at BOTH layers, Fisher exact
     (conditional MLE).  Catalog_v3 states reproduce the published 9.24; pair-table states are also written.
   MoA concordance = Catalog_v3 `moa_concordance_status` within L1+L2+L4 all-Active compounds (2,580);
@@ -89,7 +88,7 @@ def catalog_scope(pair, cat):
             add("no_%s_n_%s" % (lay, name), int((~has).sum()))
             has_c = cat.loc[idx, lay + "_state"].notna()
             add_prop("no_%s_pct_%s_catalog_states" % (lay, name), int((~has_c).sum()), len(idx),
-                     note="Catalog_v3 states (adds Catalog-only Inactive); origin of retired values")
+                     note="Catalog_v3 states (adds Catalog-only Inactive)")
 
 
 def dependency(pair, cat):

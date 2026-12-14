@@ -1,6 +1,6 @@
 # reproduce/ — re-computing the published numbers
 
-`reproduce.yaml` lists every number that is checked (270 entries): the value, where it comes from,
+`reproduce.yaml` lists every number that is checked (269 entries): the value, where it comes from,
 the script and result table that produce it, a selector that picks the number out of the table,
 and the md5 of every input file. The scripts re-compute the numbers from the input tables;
 `tests/` compares them with the stored values.
