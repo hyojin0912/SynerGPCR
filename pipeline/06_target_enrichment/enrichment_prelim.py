@@ -3,6 +3,7 @@ Hypothesis-generating; conditional approval rate with LOTO + pool baselines. No 
 # Data root is configurable: export SYNERGPCR_BASE=/path/to/released/tables
 # (defaults to ./data). All input paths below are resolved against it.
 import os
+import sys
 from pathlib import Path
 import numpy as np, pandas as pd
 from statsmodels.stats.proportion import proportion_confint
@@ -16,7 +17,8 @@ print("pandas", pd.__version__, "numpy", np.__version__, "statsmodels", statsmod
 B = BASE
 DB = B/"Output/DB/GPCRactDB/"; AN = B/"GPCRactDB/results/denovo/"
 OUT = B/"Output/NAR_DBI/WebExport_v2/"; TA = OUT/"target_analysis"
-L2_T = 0.40
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # pipeline/config.py
+from config import L2_T, BINDER_GATE_MIN_PROB  # noqa: E402
 
 # ── per-(compound,GPCR,layer) experimental state (locked: Bioassay + part11c map, any-active->Active)
 ACTIVE_MOA={"Binder","Agonist","Antagonist","Inverse Agonist","Partial Agonist","PAM","NAM"}
@@ -51,7 +53,7 @@ appr_di = set(di.loc[di.Highest_Status=="Approved","InChIKey"])  # DrugInd (sens
 # ── AI-active L2 (binder-gated) pairs
 annL2 = pd.read_csv(AN/"synergpcr_annotation_L2.csv",
                     usecols=["InChIKey","UniProt_AC","binding_prob","confidence_raw"])
-ai2 = annL2[(annL2.binding_prob>=0.5)&(annL2.confidence_raw>=L2_T)][["InChIKey","UniProt_AC"]]
+ai2 = annL2[(annL2.binding_prob>=BINDER_GATE_MIN_PROB)&(annL2.confidence_raw>=L2_T)][["InChIKey","UniProt_AC"]]
 ai2set = set(map(tuple, ai2.values))
 
 # ── restrict to universe, build pair-level flags

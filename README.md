@@ -10,6 +10,7 @@ Every compound–GPCR pair is scored active, inactive or untested at four assay 
 ## Layout
 
 - `pipeline/` — the data pipeline that produces the released tables (chain assembly, Bliss synergy index, Wilson confidence intervals, enrichment analysis, and LLM-based annotation). See `pipeline/README.md` for reproducibility tiers.
+- `reproduce/` — scripts and pytest tests that re-compute the published numbers (listed in `reproduce/reproduce.yaml`) and check the released Zenodo tables. See `reproduce/README.md`.
 - `webapp/` — the FastAPI web application that serves the interactive site. 
 - `data/examples/` — small example tables shipped with the repo so the webapp and pipeline can be run without downloading the full datasets.
   See `data/examples/README.md`, including a note on UMLS CUI usage.

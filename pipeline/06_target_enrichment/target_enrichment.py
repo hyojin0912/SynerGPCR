@@ -3,6 +3,7 @@ Recomputes from source to INDEPENDENTLY assert FINAL_STATS Task-1 anchors. READ-
 # Data root is configurable: export SYNERGPCR_BASE=/path/to/released/tables
 # (defaults to ./data). All input paths below are resolved against it.
 import os
+import sys
 from pathlib import Path
 import numpy as np, pandas as pd
 from statsmodels.stats.proportion import proportion_confint
@@ -13,7 +14,9 @@ BASE = Path(os.environ.get("SYNERGPCR_BASE", "./data"))
 np.random.seed(0)
 print("pandas",pd.__version__,"statsmodels",statsmodels.__version__)
 B=BASE; DB=B/"Output/DB/GPCRactDB/"; AN=B/"GPCRactDB/results/denovo/"
-OUT=B/"Output/NAR_DBI/WebExport_v2/"; TA=OUT/"target_analysis"; L2_T=0.40
+OUT=B/"Output/NAR_DBI/WebExport_v2/"; TA=OUT/"target_analysis"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # pipeline/config.py
+from config import L2_T, BINDER_GATE_MIN_PROB  # noqa: E402
 ACTIVE_MOA={"Binder","Agonist","Antagonist","Inverse Agonist","Partial Agonist","PAM","NAM"}
 INACTIVE_MOA={"Inactive","Non-binder"}
 LMAP={"Layer 1 (Binding)":"L1","Layer 2 (Proximal)":"L2","Layer 3 (Biased)":"L3","Layer 4 (Reporter)":"L4"}
@@ -34,7 +37,7 @@ cat=pd.read_csv(DB/"Analysis/Compound_Chain_Catalog_v3.csv",low_memory=False,use
 appr=set(cat.loc[cat.is_approved==True,"InChIKey"])
 di=pd.read_csv(DB/"Drug_Indication_Master_Integrated.csv"); appr_di=set(di.loc[di.Highest_Status=="Approved","InChIKey"])
 annL2=pd.read_csv(AN/"synergpcr_annotation_L2.csv",usecols=["InChIKey","UniProt_AC","binding_prob","confidence_raw"])
-ai2set=set(map(tuple,annL2[(annL2.binding_prob>=0.5)&(annL2.confidence_raw>=L2_T)][["InChIKey","UniProt_AC"]].values))
+ai2set=set(map(tuple,annL2[(annL2.binding_prob>=BINDER_GATE_MIN_PROB)&(annL2.confidence_raw>=L2_T)][["InChIKey","UniProt_AC"]].values))
 gu=grp[grp.UniProt_AC.isin(U)].copy()
 gu["L1a"]=gu.L1=="Active"; gu["L2a"]=gu.L2=="Active"
 gu["aiL2"]=[(ik,up) in ai2set for ik,up in zip(gu.InChIKey,gu.UniProt_AC)]

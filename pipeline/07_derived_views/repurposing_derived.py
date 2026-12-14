@@ -29,7 +29,8 @@ CL   = OUT / "compound_lookup.csv"
 TL   = OUT / "target_lookup.csv"
 GP   = OUT / "gpcract_predictions.csv"
 
-L2_T, L3_T = 0.40, 0.97
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # pipeline/config.py
+from config import L2_T, L3_T  # noqa: E402
 MOA_MAP = {"Agonist": "ag", "Partial Agonist": "ag", "PAM": "ag", "Antagonist": "an",
            "Inverse Agonist": "an", "NAM": "an", "Inactive": "inact"}
 

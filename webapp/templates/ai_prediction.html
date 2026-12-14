@@ -64,14 +64,14 @@
               <tr>
                 <td>L2 (G-Protein Coupling)</td>
                 <td>Approved drugs</td>
-                <td><strong>0.875</strong></td>
+                <td><strong>0.882</strong></td>
                 <td>395</td>
                 <td>t ≥ 0.40</td>
               </tr>
               <tr>
                 <td>L3 (β-Arrestin Recruitment)</td>
                 <td>Approved drugs</td>
-                <td><strong>0.834</strong></td>
+                <td><strong>0.833</strong></td>
                 <td>83</td>
                 <td>t ≥ 0.97</td>
               </tr>
@@ -79,7 +79,7 @@
           </table>
           <p class="text-muted mb-0" style="font-size:0.78rem;">
             Train: cell-based bioassays; Test: clinically approved drugs.
-            BACC = balanced accuracy.
+            BACC = balanced accuracy, over agonist/antagonist direction calls.
           </p>
         </div>
 
@@ -112,23 +112,23 @@
       {# ── Right: figures ── #}
       <div class="col-lg-5">
         <figure class="mb-3">
-          <img src="{{ url_for('static', path='figures/fig_gpcract_perf_L2.png') }}"
+          <img src="{{ url_for('static', path='figures/fig_gpcract_perf_L2.png') }}?v=2"
                style="max-width:100%;height:auto;border-radius:4px;cursor:zoom-in;"
                loading="lazy"
-               alt="GPCRact L2 performance — BACC 0.875"
+               alt="GPCRact L2 performance — BACC 0.882"
                onclick="document.getElementById('fig-modal-img').src=this.src;new bootstrap.Modal(document.getElementById('fig-modal')).show();">
           <figcaption class="mt-1" style="font-size:0.8rem;color:#475569;">
-            (a) G-Protein Coupling (L2) — BACC 0.875, n = 395
+            (a) G-Protein Coupling (L2) — BACC 0.882, n = 395
           </figcaption>
         </figure>
         <figure class="mb-0">
-          <img src="{{ url_for('static', path='figures/fig_gpcract_perf_L3.png') }}"
+          <img src="{{ url_for('static', path='figures/fig_gpcract_perf_L3.png') }}?v=2"
                style="max-width:100%;height:auto;border-radius:4px;cursor:zoom-in;"
                loading="lazy"
-               alt="GPCRact L3 performance — BACC 0.834"
+               alt="GPCRact L3 performance — BACC 0.833"
                onclick="document.getElementById('fig-modal-img').src=this.src;new bootstrap.Modal(document.getElementById('fig-modal')).show();">
           <figcaption class="mt-1" style="font-size:0.8rem;color:#475569;">
-            (b) β-Arrestin Recruitment (L3) — BACC 0.834, n = 83
+            (b) β-Arrestin Recruitment (L3) — BACC 0.833, n = 83
           </figcaption>
         </figure>
       </div>
@@ -149,7 +149,7 @@
       {# Left: figure #}
       <div class="col-lg-7">
         <figure class="mb-0">
-          <img src="{{ url_for('static', path='figures/fig_gpcract_3point_v2.png?v=2') }}"
+          <img src="{{ url_for('static', path='figures/fig_gpcract_3point_v2.png?v=3') }}"
                style="max-width:100%;height:auto;border-radius:4px;cursor:zoom-in;"
                loading="lazy"
                alt="GPCRact 3-point SI panel — AI completion recovers ~79% of experimental synergy"

@@ -14,6 +14,7 @@ code VERBATIM, only thresholds change.
 # Data root is configurable: export SYNERGPCR_BASE=/path/to/released/tables
 # (defaults to ./data). All input paths below are resolved against it.
 import os
+import sys
 from pathlib import Path
 from typing import Tuple
 import csv
@@ -35,8 +36,11 @@ LOOK  = B / "Output/NAR_DBI/Tables/protein_graph_type_lookup.csv"
 INFP  = B / "Output/NAR_DBI/Tables/PART11C_inference_pairs.csv"
 OUTv2 = B / "Output/NAR_DBI/Tables/SynerGPCR_WebTable_pairs_v2.csv"
 
-L2_T, L3_T = 0.40, 0.97
-N_REPS, SEED = 10_000, 0
+# Operating point, binder gate and Monte Carlo settings live in pipeline/config.py.
+# NOTE: the pools below use the confidence threshold only (no binder gate); the released,
+# binder-gated three-point table is produced by three_point_gated.py in this folder.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from config import L2_T, L3_T, N_REPS, SEED, BINDER_GATE_MIN_PROB  # noqa: E402,F401
 NA_TOK = {"NA", "nan", "None", "", "<NA>"}
 # synergy-pool L2-NA scope rule (catalog-consistent, from symmetric script)
 MOA_MAP = {"Agonist": "ag", "Partial Agonist": "ag", "PAM": "ag", "Antagonist": "an",
@@ -111,7 +115,7 @@ def main() -> None:
                         lo=si_rate(lo, e), hi=si_rate(hi, e))
         bb, bg, bc = bar("baseline", base_ik), bar("GPCRact", ceil_ik | up_ik), bar("ceiling", ceil_ik)
         nm, n95 = mc_null(base_df, len(up_ik), n_ceil, k_ceil, e)
-        print(f"\n[{tag} PANEL @ t={'0.40' if tag=='L2' else '0.97'}]  E_Bliss={e:.6f}")
+        print(f"\n[{tag} PANEL @ t={(L2_T if tag=='L2' else L3_T):.2f}]  E_Bliss={e:.6f}")
         for b in (bb, bg, bc):
             print(f"   {b['name']:9s} n={b['n']:6,d} K={b['k']:4d} rate={b['rate']*100:6.3f}% "
                   f"SI={b['si']:7.3f} CI[{b['lo']:6.3f},{b['hi']:6.3f}]")
@@ -238,7 +242,7 @@ def main() -> None:
     print(f"   full-chain SI                     = {si_full:.2f}            (REFERENCE-ONLY; L2-L3 dependent)")
     print(f"   DB-loaded AI-Active cells         = L2 {int(a2.sum()):,} / L3 {int(a3.sum()):,}; compounds {len(ub_comp):,} (valid, cell-level)")
     print(f"   repurposing N (approved, AI-Active) = {rep_active:,} of 2,420 (valid)")
-    print(f"   BACC (clinical, op-point-independent) = 0.875 / 0.834   (unchanged)")
+    print(f"   BACC (clinical, op-point-independent) = 0.882 / 0.833   (unchanged)")
     print(f"   FN Table B (approved)             = L2_FN/L1_FN 112/7 = 16x  (unchanged)")
     print("=" * 88)
 

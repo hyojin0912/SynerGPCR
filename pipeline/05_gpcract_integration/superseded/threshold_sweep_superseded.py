@@ -1,4 +1,8 @@
 """
+SUPERSEDED - not part of the live pipeline.  This sweep self-checks against the earlier operating
+point (L2 0.50 / L3 0.85); the released operating point is L2 0.40 / L3 0.97 (pipeline/config.py).
+Kept only as the record of the threshold-selection procedure.  Do not quote its SI or null values.
+
 part11_threshold_sweep_final.py  — READ-ONLY. Prints only; no file edits.
 
 Threshold sweep for L2 and L3 using the FINAL pair-level pipeline (NOT the stale

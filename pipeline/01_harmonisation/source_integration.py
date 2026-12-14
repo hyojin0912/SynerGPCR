@@ -5,9 +5,13 @@ Content: Source_Database | Data_Type | Assay_Layer | n_raw_records | n_unique_pa
 # Data root is configurable: export SYNERGPCR_BASE=/path/to/released/tables
 # (defaults to ./data). All input paths below are resolved against it.
 import os
+import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # pipeline/config.py
+from config import input_path  # noqa: E402
 
 BASE = Path(os.environ.get("SYNERGPCR_BASE", "./data"))
 
@@ -95,19 +99,21 @@ for src in clinical_sources:
 # ---------------------------------------------------------------------------
 # TOTAL row
 # ---------------------------------------------------------------------------
-# From master CSV (authoritative curated total)
-master = pd.read_csv(
-    str(BASE / "Output/DB/GPCRactDB/GPCRactDB_v2_master.csv"),
-    low_memory=False
-)
+# n_raw_records is the sum of the rows above.  Pair, compound and target counts of the TOTAL row
+# are read from the released pair table (output of 03_chain_assembly), the authoritative
+# 396,169 compound-target pairs / 277,544 compounds / 600 GPCRs.  The former hard-coded
+# n_unique_pairs = 260,938 and the superseded GPCRactDB_v2_master.csv are no longer used.
+PAIR_TABLE = input_path("compound_chain_summary.csv")
+print(f"\nLoading pair table {PAIR_TABLE} ...")
+pair_tab = pd.read_csv(str(PAIR_TABLE), usecols=["InChIKey", "UniProt_AC"])
 rows.append({
     "Source_Database": "TOTAL (GPCRactDB v2)",
     "Data_Type": "Curated multi-source integration",
     "Assay_Layer": "L1 + L2 + L3 + L4",
     "n_raw_records": sum(r["n_raw_records"] for r in rows),
-    "n_unique_pairs": 260_938,
-    "n_compounds": master["InChIKey"].nunique(),
-    "n_targets": master["UniProt_AC"].nunique(),
+    "n_unique_pairs": len(pair_tab.drop_duplicates()),
+    "n_compounds": pair_tab["InChIKey"].nunique(),
+    "n_targets": pair_tab["UniProt_AC"].nunique(),
 })
 
 df_out = pd.DataFrame(rows)

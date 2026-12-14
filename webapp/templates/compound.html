@@ -283,6 +283,12 @@
     })
     .catch(function() {});
 
+  var SINGLE_LAYERS = ['L1_only', 'L2_only', 'L3_only', 'L4_only'];
+  function displayPattern(pattern) {
+    if (!pattern || pattern === '—' || SINGLE_LAYERS.indexOf(pattern) !== -1 || pattern === 'Full_chain') return pattern;
+    return '≥ ' + pattern;
+  }
+
   function esc(str) {
     return String(str || '')
       .replace(/&/g,'&amp;').replace(/</g,'&lt;')
@@ -302,7 +308,7 @@
       var el1 = document.getElementById('info-n-targets');
       var el2 = document.getElementById('info-best-chain');
       if (el1) el1.textContent = (data.chains ? data.chains.length : 0) + ' targets';
-      if (el2 && data.synergy) el2.textContent = data.synergy.current_pattern || '—';
+      if (el2 && data.synergy) el2.textContent = displayPattern(data.synergy.current_pattern) || '—';
     })
     .catch(function(e) {
       console.error('Compound API error:', e);
@@ -323,7 +329,7 @@
     var qs = document.getElementById('compound-quick-stats');
     if (!qs) return;
     var n    = data.chains ? data.chains.length : 0;
-    var pat  = data.synergy && data.synergy.current_pattern ? data.synergy.current_pattern : '—';
+    var pat  = data.synergy && data.synergy.current_pattern ? displayPattern(data.synergy.current_pattern) : '—';
     var si   = data.synergy && data.synergy.current_si
                  ? parseFloat(data.synergy.current_si).toFixed(2) : '—';
     var rate = data.synergy && data.synergy.current_approval_rate
@@ -490,7 +496,7 @@
 
     /* Row 1: Current experimental */
     rows += '<tr>' +
-      '<td><span class="fw-600">' + esc(syn.current_pattern || 'No assay data') + '</span><br>' +
+      '<td><span class="fw-600">' + esc(displayPattern(syn.current_pattern) || 'No assay data') + '</span><br>' +
         '<small class="text-muted">Current — experimental data</small></td>' +
       '<td class="text-end fw-600">' + fmtSI(syn.current_si) + '</td>' +
       '<td class="text-end">' + fmtPct(syn.current_approval_rate) + '</td>' +

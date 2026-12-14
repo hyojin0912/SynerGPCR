@@ -1,4 +1,9 @@
 """
+SUPERSEDED - not part of the live pipeline.  This script evaluates the earlier operating point
+(L2 0.50 / L3 0.85); the released operating point is L2 0.40 / L3 0.97 (pipeline/config.py), whose
+SI and Monte Carlo null are produced by final_operating_point.py and three_point_gated.py.
+Its SI / null values (7.73 / 8.89) are not the released values.
+
 part11_si_and_null_final.py  — READ-ONLY. Writes nothing but this script's stdout.
 
 Bliss SI + Monte-Carlo random-assignment null at the FINAL locked op-points
