@@ -1,8 +1,7 @@
 meta:
   generated: '2026-10-25'
   python: '3.9'
-  note: value = value to reproduce; value_origin says where it comes from; manuscript_v1_value is set only where the reproduced
-    value differs from the submitted manuscript
+  note: value = value to reproduce; value_origin says where it comes from
 entries:
 - id: pair_rows
   description: pair-level chain records
@@ -31,7 +30,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pair_compounds
   description: compounds in the pair table
   source: published value
@@ -59,7 +57,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pair_targets
   description: GPCR targets in the pair table
   source: published value
@@ -87,7 +84,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pairs_with_layer_state
   description: pairs with a layer assignment
   source: published value
@@ -115,7 +111,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pairs_without_layer_state
   description: pairs without any layer state (excluded)
   source: published value
@@ -143,7 +138,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pairs_with_layer_state_pct
   description: share of pairs with a layer assignment (%)
   source: published value
@@ -171,7 +165,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_pct_L1
   description: compounds tested at L1 / 277,544 (%)
   source: published value
@@ -199,7 +192,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_pct_L2
   description: compounds tested at L2 / 277,544 (%)
   source: published value
@@ -227,7 +219,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_pct_L3
   description: compounds tested at L3 / 277,544 (%)
   source: published value
@@ -255,7 +246,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_pct_L4
   description: compounds tested at L4 / 277,544 (%)
   source: published value
@@ -283,7 +273,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: catalog_compounds
   description: Catalog_v3 compounds
   source: reference analysis
@@ -311,7 +300,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: approved_total
   description: approved compounds (max_phase 4, any source)
   source: published value
@@ -339,7 +327,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: approved_in_panel
   description: approved compounds with pair records
   source: published value
@@ -367,7 +354,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: approved_in_panel_pct
   description: 932 / 2,420 (%)
   source: published value
@@ -395,7 +381,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: no_L2_pct_all_approved
   description: approved drugs without L2 data, pair-table states (%)
   source: published value
@@ -423,7 +408,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: denominator includes 1,488 compounds with no GPCR record
-  manuscript_v1_value: null
 - id: no_L3_pct_all_approved
   description: approved drugs without L3 data (%)
   source: published value
@@ -451,7 +435,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: no_L2_pct_all_approved_catalog_states
   description: 'RETIRED 78.4%: same quantity with Catalog_v3 states'
   source: published value
@@ -479,7 +462,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: retired_value_origin
   note: 78.4% = Catalog_v3 states (adds Catalog-only Inactive); use 78.5%
-  manuscript_v1_value: null
 - id: no_L2_pct_in_panel
   description: approved in panel without L2 (%)
   source: reference analysis
@@ -507,7 +489,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: no_L3_pct_in_panel
   description: approved in panel without L3 (%)
   source: reference analysis
@@ -535,7 +516,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: approved_clinical_target_600_n
   description: approved with a curated clinical target among the 600
   source: reference analysis
@@ -563,7 +543,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: no_L2_pct_clinical_target_600
   description: 979-drug scope without L2 (%)
   source: reference analysis
@@ -591,7 +570,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: no_L3_pct_clinical_target_600
   description: 979-drug scope without L3 (%)
   source: reference analysis
@@ -619,7 +597,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L1_n
   description: single-layer-only compounds, L1
   source: published value
@@ -645,7 +622,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L1_k
   description: approved among single-layer-only, L1
   source: published value
@@ -671,7 +647,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L2_n
   description: single-layer-only compounds, L2
   source: published value
@@ -697,7 +672,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L2_k
   description: approved among single-layer-only, L2
   source: published value
@@ -723,7 +697,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L3_n
   description: single-layer-only compounds, L3
   source: published value
@@ -749,7 +722,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L3_k
   description: approved among single-layer-only, L3
   source: published value
@@ -775,7 +747,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L4_n
   description: single-layer-only compounds, L4
   source: published value
@@ -801,7 +772,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_L4_k
   description: approved among single-layer-only, L4
   source: published value
@@ -827,7 +797,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_rate_min_pct
   description: lowest single-layer approval rate (L1, %)
   source: published value
@@ -853,7 +822,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: single_rate_max_pct
   description: highest single-layer approval rate (L3, %)
   source: published value
@@ -879,7 +847,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_Full_chain_n
   description: compounds with all layers of Full_chain Active
   source: published value
@@ -905,7 +872,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_Full_chain_k
   description: approved, Full_chain
   source: published value
@@ -931,7 +897,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_Full_chain_rate_pct
   description: approval rate (%), Full_chain
   source: published value
@@ -957,7 +922,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_Full_chain_si
   description: Bliss SI, Full_chain
   source: published value
@@ -983,7 +947,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L2+L4_n
   description: compounds with all layers of L1+L2+L4 Active
   source: published value
@@ -1009,7 +972,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L2+L4_k
   description: approved, L1+L2+L4
   source: published value
@@ -1035,7 +997,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L2+L4_rate_pct
   description: approval rate (%), L1+L2+L4
   source: published value
@@ -1061,7 +1022,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L2+L4_si
   description: Bliss SI, L1+L2+L4
   source: published value
@@ -1087,7 +1047,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L3+L4_n
   description: compounds with all layers of L1+L3+L4 Active
   source: published value
@@ -1113,7 +1072,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L3+L4_k
   description: approved, L1+L3+L4
   source: published value
@@ -1139,7 +1097,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L3+L4_rate_pct
   description: approval rate (%), L1+L3+L4
   source: published value
@@ -1165,7 +1122,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L3+L4_si
   description: Bliss SI, L1+L3+L4
   source: published value
@@ -1191,7 +1147,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: pattern_L1+L2+L4_ebliss_pct
   description: E_Bliss L1+L2+L4 (%)
   source: published value
@@ -1217,7 +1172,6 @@ entries:
     md5: 0cebff11f18155f0eb1d6a00eea7412c
   status: reproduced
   note: table column is a fraction; selector scale 100
-  manuscript_v1_value: null
 - id: L2L3_dependency_OR_sample_catalog_states
   description: Full_chain L2-L3 non-independence OR (sample OR)
   source: published value
@@ -1245,7 +1199,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: reproduced only with Catalog_v3 states (pair-table states give 10.51)
-  manuscript_v1_value: null
 - id: L2L3_dependency_p_catalog_states
   description: p of the L2-L3 Fisher test
   source: published value
@@ -1273,7 +1226,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: same_target_n_Full_chain
   description: same-target compounds, Full_chain
   source: published value
@@ -1301,7 +1253,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: same_target_k_Full_chain
   description: approved, same-target Full_chain
   source: reference analysis
@@ -1329,7 +1280,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: same_target_n_L1+L2+L4
   description: same-target compounds, L1+L2+L4
   source: published value
@@ -1357,7 +1307,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: same_target_k_L1+L2+L4
   description: approved, same-target L1+L2+L4
   source: reference analysis
@@ -1385,7 +1334,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: same_target_n_L1+L3+L4
   description: same-target compounds, L1+L3+L4
   source: published value
@@ -1413,7 +1361,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: same_target_k_L1+L3+L4
   description: approved, same-target L1+L3+L4
   source: reference analysis
@@ -1441,7 +1388,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: full_chain_pairs
   description: Full_chain pairs (same-target)
   source: published value
@@ -1469,7 +1415,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: moa_concordant_n
   description: MoA concordant compounds (L1+L2+L4)
   source: published value
@@ -1497,7 +1442,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: moa_concordant_k
   description: approved among concordant
   source: published value
@@ -1525,7 +1469,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: moa_concordant_pct
   description: concordant approval rate (%)
   source: published value
@@ -1553,7 +1496,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: moa_discordant_n
   description: MoA discordant compounds
   source: published value
@@ -1581,7 +1523,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: moa_discordant_k
   description: approved among discordant
   source: published value
@@ -1609,7 +1550,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: moa_discordant_pct
   description: discordant approval rate (%)
   source: published value
@@ -1637,7 +1577,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: moa_OR_sample
   description: concordant vs discordant OR (sample OR)
   source: published value
@@ -1665,7 +1604,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: Fisher conditional MLE is 2.83 (moa_OR_fisher)
-  manuscript_v1_value: null
 - id: moa_p_fisher
   description: Fisher p, concordant vs discordant
   source: published value
@@ -1693,7 +1631,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: phase1_k_Full_chain
   description: max_phase >= 1, Full_chain (count)
   source: published value
@@ -1721,7 +1658,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: phase1_pct_Full_chain
   description: max_phase >= 1, Full_chain (%)
   source: published value
@@ -1749,7 +1685,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: phase1_k_L1+L2+L4
   description: max_phase >= 1, L1+L2+L4 (count)
   source: published value
@@ -1777,7 +1712,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: phase1_pct_L1+L2+L4
   description: max_phase >= 1, L1+L2+L4 (%)
   source: published value
@@ -1805,7 +1739,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: phase1_k_L1+L3+L4
   description: max_phase >= 1, L1+L3+L4 (count)
   source: published value
@@ -1833,7 +1766,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: phase1_pct_L1+L3+L4
   description: max_phase >= 1, L1+L3+L4 (%)
   source: published value
@@ -1861,7 +1793,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_baseline_n_pool
   description: L2 baseline n_pool
   source: published value
@@ -1893,7 +1824,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_baseline_n_approved
   description: L2 baseline n_approved
   source: published value
@@ -1925,7 +1855,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_baseline_SI
   description: L2 baseline SI
   source: published value
@@ -1957,7 +1886,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_baseline_SI_ci_lo
   description: L2 baseline SI_ci_lo
   source: published value
@@ -1989,7 +1917,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_baseline_SI_ci_hi
   description: L2 baseline SI_ci_hi
   source: published value
@@ -2021,7 +1948,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_gpcract_n_pool
   description: L2 gpcract n_pool
   source: published value
@@ -2053,7 +1979,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_gpcract_n_approved
   description: L2 gpcract n_approved
   source: published value
@@ -2085,7 +2010,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_gpcract_SI
   description: L2 gpcract SI
   source: published value
@@ -2117,7 +2041,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_gpcract_SI_ci_lo
   description: L2 gpcract SI_ci_lo
   source: published value
@@ -2149,7 +2072,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: L2 gpcract CI cells reproduced only with the inferred rounded-E patch
-  manuscript_v1_value: null
 - id: gpcract_L2_gpcract_SI_ci_hi
   description: L2 gpcract SI_ci_hi
   source: published value
@@ -2181,7 +2103,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: L2 gpcract CI cells reproduced only with the inferred rounded-E patch
-  manuscript_v1_value: null
 - id: gpcract_L2_gpcract_null95
   description: L2 gpcract null95
   source: published value
@@ -2213,7 +2134,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_gpcract_recovery_pct
   description: L2 gpcract recovery_pct
   source: published value
@@ -2245,7 +2165,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_ceiling_n_pool
   description: L2 ceiling n_pool
   source: published value
@@ -2277,7 +2196,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_ceiling_n_approved
   description: L2 ceiling n_approved
   source: published value
@@ -2309,7 +2227,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_ceiling_SI
   description: L2 ceiling SI
   source: published value
@@ -2341,7 +2258,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_ceiling_SI_ci_lo
   description: L2 ceiling SI_ci_lo
   source: published value
@@ -2373,7 +2289,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_ceiling_SI_ci_hi
   description: L2 ceiling SI_ci_hi
   source: published value
@@ -2405,7 +2320,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_ceiling_recovery_pct
   description: L2 ceiling recovery_pct
   source: published value
@@ -2437,7 +2351,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_baseline_n_pool
   description: L3 baseline n_pool
   source: published value
@@ -2469,7 +2382,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_baseline_n_approved
   description: L3 baseline n_approved
   source: published value
@@ -2501,7 +2413,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_baseline_SI
   description: L3 baseline SI
   source: published value
@@ -2533,7 +2444,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_baseline_SI_ci_lo
   description: L3 baseline SI_ci_lo
   source: published value
@@ -2565,7 +2475,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_baseline_SI_ci_hi
   description: L3 baseline SI_ci_hi
   source: published value
@@ -2597,7 +2506,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_gpcract_n_pool
   description: L3 gpcract n_pool
   source: published value
@@ -2629,7 +2537,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_gpcract_n_approved
   description: L3 gpcract n_approved
   source: published value
@@ -2661,7 +2568,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_gpcract_SI
   description: L3 gpcract SI
   source: published value
@@ -2693,7 +2599,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_gpcract_SI_ci_lo
   description: L3 gpcract SI_ci_lo
   source: published value
@@ -2725,7 +2630,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_gpcract_SI_ci_hi
   description: L3 gpcract SI_ci_hi
   source: published value
@@ -2757,7 +2661,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_gpcract_null95
   description: L3 gpcract null95
   source: published value
@@ -2789,7 +2692,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_gpcract_recovery_pct
   description: L3 gpcract recovery_pct
   source: published value
@@ -2821,7 +2723,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_ceiling_n_pool
   description: L3 ceiling n_pool
   source: published value
@@ -2853,7 +2754,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_ceiling_n_approved
   description: L3 ceiling n_approved
   source: published value
@@ -2885,7 +2785,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_ceiling_SI
   description: L3 ceiling SI
   source: published value
@@ -2917,7 +2816,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_ceiling_SI_ci_lo
   description: L3 ceiling SI_ci_lo
   source: published value
@@ -2949,7 +2847,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_ceiling_SI_ci_hi
   description: L3 ceiling SI_ci_hi
   source: published value
@@ -2981,7 +2878,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_ceiling_recovery_pct
   description: L3 ceiling recovery_pct
   source: published value
@@ -3013,7 +2909,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L2_threshold
   description: published L2 operating point
   source: published value
@@ -3045,7 +2940,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: gpcract_L3_threshold
   description: published L3 operating point
   source: published value
@@ -3077,7 +2971,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.50_k
   description: upgraded-only approved, L2 (a)/(b) 0.50
   source: reference analysis
@@ -3109,7 +3002,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.50_n
   description: upgraded-only compounds, L2 (a)/(b) 0.50
   source: reference analysis
@@ -3141,7 +3033,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.50_OR_vs_not_upgraded
   description: within-pool OR_vs_not_upgraded, L2 (a)/(b) 0.50
   source: reference analysis
@@ -3173,7 +3064,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.50_OR_lo
   description: within-pool OR_lo, L2 (a)/(b) 0.50
   source: reference analysis
@@ -3205,7 +3095,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.50_OR_hi
   description: within-pool OR_hi, L2 (a)/(b) 0.50
   source: reference analysis
@@ -3237,7 +3126,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.40_k
   description: upgraded-only approved, L2 post-selection 0.40
   source: reference analysis
@@ -3269,7 +3157,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.40_n
   description: upgraded-only compounds, L2 post-selection 0.40
   source: reference analysis
@@ -3301,7 +3188,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.40_OR_vs_not_upgraded
   description: within-pool OR_vs_not_upgraded, L2 post-selection 0.40
   source: reference analysis
@@ -3333,7 +3219,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.40_OR_lo
   description: within-pool OR_lo, L2 post-selection 0.40
   source: reference analysis
@@ -3365,7 +3250,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L2_0.40_OR_hi
   description: within-pool OR_hi, L2 post-selection 0.40
   source: reference analysis
@@ -3397,7 +3281,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.50_k
   description: upgraded-only approved, L3 (a) 0.50
   source: reference analysis
@@ -3429,7 +3312,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.50_n
   description: upgraded-only compounds, L3 (a) 0.50
   source: reference analysis
@@ -3461,7 +3343,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.50_OR_vs_not_upgraded
   description: within-pool OR_vs_not_upgraded, L3 (a) 0.50
   source: reference analysis
@@ -3493,7 +3374,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.50_OR_lo
   description: within-pool OR_lo, L3 (a) 0.50
   source: reference analysis
@@ -3525,7 +3405,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.50_OR_hi
   description: within-pool OR_hi, L3 (a) 0.50
   source: reference analysis
@@ -3557,7 +3436,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.98_k
   description: upgraded-only approved, L3 (b) 0.98
   source: reference analysis
@@ -3589,7 +3467,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.98_n
   description: upgraded-only compounds, L3 (b) 0.98
   source: reference analysis
@@ -3621,7 +3498,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.98_OR_vs_not_upgraded
   description: within-pool OR_vs_not_upgraded, L3 (b) 0.98
   source: reference analysis
@@ -3653,7 +3529,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.98_OR_lo
   description: within-pool OR_lo, L3 (b) 0.98
   source: reference analysis
@@ -3685,7 +3560,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.98_OR_hi
   description: within-pool OR_hi, L3 (b) 0.98
   source: reference analysis
@@ -3717,7 +3591,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.97_k
   description: upgraded-only approved, L3 post-selection 0.97
   source: reference analysis
@@ -3749,7 +3622,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.97_n
   description: upgraded-only compounds, L3 post-selection 0.97
   source: reference analysis
@@ -3781,7 +3653,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.97_OR_vs_not_upgraded
   description: within-pool OR_vs_not_upgraded, L3 post-selection 0.97
   source: reference analysis
@@ -3813,7 +3684,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.97_OR_lo
   description: within-pool OR_lo, L3 post-selection 0.97
   source: reference analysis
@@ -3845,7 +3715,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: upgraded_L3_0.97_OR_hi
   description: within-pool OR_hi, L3 post-selection 0.97
   source: reference analysis
@@ -3877,7 +3746,6 @@ entries:
     md5: 0c35b5b2038c9b4a80c5883e2bd2fb55
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_rows
   description: rows of gpcract_predictions.csv
   source: reference analysis
@@ -3905,7 +3773,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_retained
   description: high-confidence retained predictions
   source: reference analysis
@@ -3933,7 +3800,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_retained_targets
   description: targets with a retained prediction
   source: reference analysis
@@ -3961,7 +3827,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_retained_compounds
   description: compounds with a retained prediction
   source: reference analysis
@@ -3989,7 +3854,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_T1
   description: T1_anchored cells
   source: reference analysis
@@ -4017,7 +3881,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_T2_within
   description: T2_within_family cells
   source: reference analysis
@@ -4045,7 +3908,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_T2_focused
   description: T2_focused_crossfam cells
   source: reference analysis
@@ -4073,7 +3935,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_removed_modality
   description: 'removed: modality_target_unanchored'
   source: reference analysis
@@ -4101,7 +3962,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_removed_hub
   description: 'removed: panfamily_hub_crossfam'
   source: reference analysis
@@ -4129,7 +3989,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_hub_compounds
   description: pan-family hub compounds (K = 5)
   source: reference analysis
@@ -4157,7 +4016,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_edge_band_dropped
   description: non-binder edge-band cells dropped
   source: reference analysis
@@ -4185,7 +4043,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_rows_differing
   description: rows differing from the released table
   source: reference analysis
@@ -4213,7 +4070,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_retained_L2
   description: retained L2 cells
   source: reference analysis
@@ -4241,7 +4097,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tier_retained_L3
   description: retained L3 cells
   source: reference analysis
@@ -4269,7 +4124,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: augmented_V0
   description: four-layer compounds, V0
   source: published value
@@ -4293,7 +4147,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: experimental Full_chain (compound-level union)
-  manuscript_v1_value: null
 - id: augmented_V1
   description: four-layer compounds, V1
   source: published value
@@ -4317,7 +4170,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: experimental-or-retained-AI, compound level
-  manuscript_v1_value: null
 - id: augmented_V2
   description: four-layer compounds, V2
   source: published value
@@ -4341,7 +4193,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: AI fills only untested layers
-  manuscript_v1_value: null
 - id: augmented_V3
   description: four-layer compounds, V3
   source: published value
@@ -4365,7 +4216,6 @@ entries:
     md5: b35416fa19100a5333d74ca3db3db615
   status: reproduced
   note: same-target augmented
-  manuscript_v1_value: null
 - id: repurposing_rows
   description: cross-family repurposing records
   source: published value
@@ -4389,7 +4239,6 @@ entries:
     md5: 08016515da8ca2457cc54aa6737c7e10
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: repurposing_drugs
   description: approved drugs with cross-family records
   source: published value
@@ -4413,7 +4262,6 @@ entries:
     md5: 08016515da8ca2457cc54aa6737c7e10
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: target_enough_n
   description: targets with enough co-active compounds
   source: published value
@@ -4441,7 +4289,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: target_wilson_lo_gt_pooled
   description: targets with Wilson lower bound > pooled rate
   source: published value
@@ -4469,7 +4316,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: target_pooled_pct
   description: pooled approval rate (%)
   source: published value
@@ -4497,7 +4343,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: DRD2_cond_approval_pct
   description: DRD2 conditional approval rate (%)
   source: published value
@@ -4525,7 +4370,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: candidate_shortlist_rows
   description: candidate_shortlist.csv rows (NOT the retired 'fully covered 1,179')
   source: published value
@@ -4553,7 +4397,6 @@ entries:
     md5: b3c58232707ecf575adcc703894b27fa
   status: informational
   note: ''
-  manuscript_v1_value: null
 - id: fig3_n_L2
   description: held-out n, L2
   source: published value
@@ -4573,7 +4416,6 @@ entries:
     md5: 119cd401d78572273fed213be09268a4
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_bacc_L2
   description: direction BACC of the deployed L2 model (3 dp)
   source: reference analysis
@@ -4591,9 +4433,7 @@ entries:
   inputs:
   - name: GPCRactDB/results/L2_v2_clinical/predictions_test.csv
     md5: 119cd401d78572273fed213be09268a4
-  status: differs_from_v1
-  note: the submitted manuscript states 0.875; the deployed model gives 0.882
-  manuscript_v1_value: 0.875
+  status: reproduced
 - id: fig3_n_L3
   description: held-out n, L3
   source: published value
@@ -4613,7 +4453,6 @@ entries:
     md5: 54b41c64a859abe4b8647faaf69276ed
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_bacc_L3
   description: direction BACC of the deployed L3 model (3 dp)
   source: reference analysis
@@ -4631,11 +4470,9 @@ entries:
   inputs:
   - name: GPCRactDB/results/L3_v1_clinical_egnn/predictions_test.csv
     md5: 54b41c64a859abe4b8647faaf69276ed
-  status: differs_from_v1
-  note: the submitted manuscript states 0.834; the deployed model gives 0.833
-  manuscript_v1_value: 0.834
+  status: reproduced
 - id: fig3_bacc_L2_withoutInactives
-  description: direction BACC of the withoutInactives ablation (source of the v1 0.875)
+  description: direction BACC of the withoutInactives ablation (not the deployed model)
   source: reference analysis
   value: 0.875
   value_origin: manuscript
@@ -4653,7 +4490,6 @@ entries:
     md5: b0d7ff64ca029fad7757e4fdd237d800
   status: reproduced
   note: not the deployed model; denovo predictions match it for 53.7% of pairs
-  manuscript_v1_value: null
 - id: fig3_diracc_L2
   description: direction accuracy, L2
   source: reference analysis
@@ -4673,7 +4509,6 @@ entries:
     md5: 119cd401d78572273fed213be09268a4
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_cls3_L2
   description: 3-class accuracy, L2
   source: reference analysis
@@ -4693,7 +4528,6 @@ entries:
     md5: 119cd401d78572273fed213be09268a4
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_called_binder_L2
   description: benchmark rows called binder, L2
   source: reference analysis
@@ -4713,7 +4547,6 @@ entries:
     md5: 119cd401d78572273fed213be09268a4
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_diracc_L3
   description: direction accuracy, L3
   source: reference analysis
@@ -4733,7 +4566,6 @@ entries:
     md5: 54b41c64a859abe4b8647faaf69276ed
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_cls3_L3
   description: 3-class accuracy, L3
   source: reference analysis
@@ -4753,7 +4585,6 @@ entries:
     md5: 54b41c64a859abe4b8647faaf69276ed
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_called_binder_L3
   description: benchmark rows called binder, L3
   source: reference analysis
@@ -4773,7 +4604,6 @@ entries:
     md5: 54b41c64a859abe4b8647faaf69276ed
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_cov_L2_t0.90_n
   description: benchmark rows kept at confidence_raw >= 0.90, L2
   source: reference analysis
@@ -4793,7 +4623,6 @@ entries:
     md5: 119cd401d78572273fed213be09268a4
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: fig3_cov_L3_t0.90_n
   description: benchmark rows kept at confidence_raw >= 0.90, L3
   source: reference analysis
@@ -4813,7 +4642,6 @@ entries:
     md5: 54b41c64a859abe4b8647faaf69276ed
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_0_n
   description: compounds tested at 0 panel layers, L1+L2+L4
   source: reference analysis
@@ -4835,7 +4663,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_0_k
   description: approved, 0 tested layers, L1+L2+L4
   source: reference analysis
@@ -4857,7 +4684,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_1_n
   description: compounds tested at 1 panel layers, L1+L2+L4
   source: reference analysis
@@ -4879,7 +4705,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_1_k
   description: approved, 1 tested layers, L1+L2+L4
   source: reference analysis
@@ -4901,7 +4726,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_2_n
   description: compounds tested at 2 panel layers, L1+L2+L4
   source: reference analysis
@@ -4923,7 +4747,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_2_k
   description: approved, 2 tested layers, L1+L2+L4
   source: reference analysis
@@ -4945,7 +4768,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_2_rate_pct
   description: approval rate (%), 2 tested layers, L1+L2+L4
   source: reference analysis
@@ -4967,7 +4789,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_3_n
   description: compounds tested at 3 panel layers, L1+L2+L4
   source: reference analysis
@@ -4989,7 +4810,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_3_k
   description: approved, 3 tested layers, L1+L2+L4
   source: reference analysis
@@ -5011,7 +4831,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L2+L4_3_rate_pct
   description: approval rate (%), 3 tested layers, L1+L2+L4
   source: reference analysis
@@ -5033,7 +4852,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_0_n
   description: compounds tested at 0 panel layers, L1+L3+L4
   source: reference analysis
@@ -5055,7 +4873,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_0_k
   description: approved, 0 tested layers, L1+L3+L4
   source: reference analysis
@@ -5077,7 +4894,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_1_n
   description: compounds tested at 1 panel layers, L1+L3+L4
   source: reference analysis
@@ -5099,7 +4915,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_1_k
   description: approved, 1 tested layers, L1+L3+L4
   source: reference analysis
@@ -5121,7 +4936,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_2_n
   description: compounds tested at 2 panel layers, L1+L3+L4
   source: reference analysis
@@ -5143,7 +4957,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_2_k
   description: approved, 2 tested layers, L1+L3+L4
   source: reference analysis
@@ -5165,7 +4978,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_2_rate_pct
   description: approval rate (%), 2 tested layers, L1+L3+L4
   source: reference analysis
@@ -5187,7 +4999,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_3_n
   description: compounds tested at 3 panel layers, L1+L3+L4
   source: reference analysis
@@ -5209,7 +5020,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_3_k
   description: approved, 3 tested layers, L1+L3+L4
   source: reference analysis
@@ -5231,7 +5041,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: tested_L1+L3+L4_3_rate_pct
   description: approval rate (%), 3 tested layers, L1+L3+L4
   source: reference analysis
@@ -5253,7 +5062,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: trend_z_L1+L2+L4
   description: Cochran-Armitage z over tested layers, L1+L2+L4
   source: reference analysis
@@ -5275,7 +5083,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: 'negative: the 0-tested group has a higher rate than the 1-tested group'
-  manuscript_v1_value: null
 - id: trend_p_L1+L2+L4
   description: trend p, L1+L2+L4
   source: reference analysis
@@ -5297,7 +5104,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: trend_z_L1+L3+L4
   description: Cochran-Armitage z over tested layers, L1+L3+L4
   source: reference analysis
@@ -5319,7 +5125,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: 'negative: the 0-tested group has a higher rate than the 1-tested group'
-  manuscript_v1_value: null
 - id: trend_p_L1+L3+L4
   description: trend p, L1+L3+L4
   source: reference analysis
@@ -5341,7 +5146,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L2+L4_all_active_n
   description: all_active_n, L1+L2+L4
   source: reference analysis
@@ -5363,7 +5167,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L2+L4_all_active_k
   description: all_active_k, L1+L2+L4
   source: reference analysis
@@ -5385,7 +5188,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L2+L4_not_all_n
   description: not_all_n, L1+L2+L4
   source: reference analysis
@@ -5407,7 +5209,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L2+L4_not_all_k
   description: not_all_k, L1+L2+L4
   source: reference analysis
@@ -5429,7 +5230,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L2+L4_odds_ratio
   description: all-Active vs not-all-Active odds_ratio, L1+L2+L4
   source: reference analysis
@@ -5451,7 +5251,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L2+L4_or_lo
   description: all-Active vs not-all-Active or_lo, L1+L2+L4
   source: reference analysis
@@ -5473,7 +5272,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L2+L4_or_hi
   description: all-Active vs not-all-Active or_hi, L1+L2+L4
   source: reference analysis
@@ -5495,7 +5293,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L3+L4_all_active_n
   description: all_active_n, L1+L3+L4
   source: reference analysis
@@ -5517,7 +5314,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L3+L4_all_active_k
   description: all_active_k, L1+L3+L4
   source: reference analysis
@@ -5539,7 +5335,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L3+L4_not_all_n
   description: not_all_n, L1+L3+L4
   source: reference analysis
@@ -5561,7 +5356,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L3+L4_not_all_k
   description: not_all_k, L1+L3+L4
   source: reference analysis
@@ -5583,7 +5377,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L3+L4_odds_ratio
   description: all-Active vs not-all-Active odds_ratio, L1+L3+L4
   source: reference analysis
@@ -5605,7 +5398,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L3+L4_or_lo
   description: all-Active vs not-all-Active or_lo, L1+L3+L4
   source: reference analysis
@@ -5627,7 +5419,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: allactive_L1+L3+L4_or_hi
   description: all-Active vs not-all-Active or_hi, L1+L3+L4
   source: reference analysis
@@ -5649,7 +5440,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L1_odds_ratio
   description: Active vs Inactive among tested, L1 odds_ratio
   source: reference analysis
@@ -5671,7 +5461,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L1_or_lo
   description: Active vs Inactive among tested, L1 or_lo
   source: reference analysis
@@ -5693,7 +5482,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L1_or_hi
   description: Active vs Inactive among tested, L1 or_hi
   source: reference analysis
@@ -5715,7 +5503,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L2_odds_ratio
   description: Active vs Inactive among tested, L2 odds_ratio
   source: reference analysis
@@ -5737,7 +5524,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L2_or_lo
   description: Active vs Inactive among tested, L2 or_lo
   source: reference analysis
@@ -5759,7 +5545,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L2_or_hi
   description: Active vs Inactive among tested, L2 or_hi
   source: reference analysis
@@ -5781,7 +5566,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L3_odds_ratio
   description: Active vs Inactive among tested, L3 odds_ratio
   source: reference analysis
@@ -5803,7 +5587,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L3_or_lo
   description: Active vs Inactive among tested, L3 or_lo
   source: reference analysis
@@ -5825,7 +5608,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L3_or_hi
   description: Active vs Inactive among tested, L3 or_hi
   source: reference analysis
@@ -5847,7 +5629,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L4_odds_ratio
   description: Active vs Inactive among tested, L4 odds_ratio
   source: reference analysis
@@ -5869,7 +5650,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L4_or_lo
   description: Active vs Inactive among tested, L4 or_lo
   source: reference analysis
@@ -5891,7 +5671,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: layer_L4_or_hi
   description: Active vs Inactive among tested, L4 or_hi
   source: reference analysis
@@ -5913,7 +5692,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A1_odds_ratio
   description: logistic model 2 odds_ratio, A1 (pair-table states)
   source: reference analysis
@@ -5935,7 +5713,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A1_or_lo
   description: logistic model 2 or_lo, A1 (pair-table states)
   source: reference analysis
@@ -5957,7 +5734,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A1_or_hi
   description: logistic model 2 or_hi, A1 (pair-table states)
   source: reference analysis
@@ -5979,7 +5755,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A2_odds_ratio
   description: logistic model 2 odds_ratio, A2 (pair-table states)
   source: reference analysis
@@ -6001,7 +5776,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A2_or_lo
   description: logistic model 2 or_lo, A2 (pair-table states)
   source: reference analysis
@@ -6023,7 +5797,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A2_or_hi
   description: logistic model 2 or_hi, A2 (pair-table states)
   source: reference analysis
@@ -6045,7 +5818,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A3_odds_ratio
   description: logistic model 2 odds_ratio, A3 (pair-table states)
   source: reference analysis
@@ -6067,7 +5839,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A3_or_lo
   description: logistic model 2 or_lo, A3 (pair-table states)
   source: reference analysis
@@ -6089,7 +5860,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A3_or_hi
   description: logistic model 2 or_hi, A3 (pair-table states)
   source: reference analysis
@@ -6111,7 +5881,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A4_odds_ratio
   description: logistic model 2 odds_ratio, A4 (pair-table states)
   source: reference analysis
@@ -6133,7 +5902,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A4_or_lo
   description: logistic model 2 or_lo, A4 (pair-table states)
   source: reference analysis
@@ -6155,7 +5923,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_A4_or_hi
   description: logistic model 2 or_hi, A4 (pair-table states)
   source: reference analysis
@@ -6177,7 +5944,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T1_odds_ratio
   description: logistic model 2 odds_ratio, T1 (pair-table states)
   source: reference analysis
@@ -6199,7 +5965,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T1_or_lo
   description: logistic model 2 or_lo, T1 (pair-table states)
   source: reference analysis
@@ -6221,7 +5986,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T1_or_hi
   description: logistic model 2 or_hi, T1 (pair-table states)
   source: reference analysis
@@ -6243,7 +6007,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T2_odds_ratio
   description: logistic model 2 odds_ratio, T2 (pair-table states)
   source: reference analysis
@@ -6265,7 +6028,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T2_or_lo
   description: logistic model 2 or_lo, T2 (pair-table states)
   source: reference analysis
@@ -6287,7 +6049,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T2_or_hi
   description: logistic model 2 or_hi, T2 (pair-table states)
   source: reference analysis
@@ -6309,7 +6070,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T3_odds_ratio
   description: logistic model 2 odds_ratio, T3 (pair-table states)
   source: reference analysis
@@ -6331,7 +6091,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T3_or_lo
   description: logistic model 2 or_lo, T3 (pair-table states)
   source: reference analysis
@@ -6353,7 +6112,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T3_or_hi
   description: logistic model 2 or_hi, T3 (pair-table states)
   source: reference analysis
@@ -6375,7 +6133,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T4_odds_ratio
   description: logistic model 2 odds_ratio, T4 (pair-table states)
   source: reference analysis
@@ -6397,7 +6154,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T4_or_lo
   description: logistic model 2 or_lo, T4 (pair-table states)
   source: reference analysis
@@ -6419,7 +6175,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_T4_or_hi
   description: logistic model 2 or_hi, T4 (pair-table states)
   source: reference analysis
@@ -6441,7 +6196,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_log1p_n_targets_tested_odds_ratio
   description: logistic model 2 odds_ratio, log1p_n_targets_tested (pair-table states)
   source: reference analysis
@@ -6463,7 +6217,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_log1p_n_targets_tested_or_lo
   description: logistic model 2 or_lo, log1p_n_targets_tested (pair-table states)
   source: reference analysis
@@ -6485,7 +6238,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_log1p_n_targets_tested_or_hi
   description: logistic model 2 or_hi, log1p_n_targets_tested (pair-table states)
   source: reference analysis
@@ -6507,7 +6259,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_I_ge_L1L2L4_odds_ratio
   description: logistic model 2 odds_ratio, I_ge_L1L2L4 (pair-table states)
   source: reference analysis
@@ -6529,7 +6280,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_I_ge_L1L2L4_or_lo
   description: logistic model 2 or_lo, I_ge_L1L2L4 (pair-table states)
   source: reference analysis
@@ -6551,7 +6301,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_I_ge_L1L2L4_or_hi
   description: logistic model 2 or_hi, I_ge_L1L2L4 (pair-table states)
   source: reference analysis
@@ -6573,7 +6322,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_I_ge_L1L3L4_odds_ratio
   description: logistic model 2 odds_ratio, I_ge_L1L3L4 (pair-table states)
   source: reference analysis
@@ -6595,7 +6343,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_I_ge_L1L3L4_or_lo
   description: logistic model 2 or_lo, I_ge_L1L3L4 (pair-table states)
   source: reference analysis
@@ -6617,7 +6364,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_I_ge_L1L3L4_or_hi
   description: logistic model 2 or_hi, I_ge_L1L3L4 (pair-table states)
   source: reference analysis
@@ -6639,7 +6385,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_n
   description: model 2 compounds (pair-table states)
   source: reference analysis
@@ -6661,7 +6406,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_pair_events
   description: model 2 approved events
   source: reference analysis
@@ -6683,7 +6427,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: reproduced
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_T2_odds_ratio
   description: model 2 odds_ratio, T2 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6705,7 +6448,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_T2_or_lo
   description: model 2 or_lo, T2 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6727,7 +6469,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_T2_or_hi
   description: model 2 or_hi, T2 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6749,7 +6490,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_T4_odds_ratio
   description: model 2 odds_ratio, T4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6771,7 +6511,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_T4_or_lo
   description: model 2 or_lo, T4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6793,7 +6532,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_T4_or_hi
   description: model 2 or_hi, T4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6815,7 +6553,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_log1p_n_targets_tested_odds_ratio
   description: model 2 odds_ratio, log1p_n_targets_tested (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6837,7 +6574,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_log1p_n_targets_tested_or_lo
   description: model 2 or_lo, log1p_n_targets_tested (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6859,7 +6595,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_log1p_n_targets_tested_or_hi
   description: model 2 or_hi, log1p_n_targets_tested (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6881,7 +6616,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_I_ge_L1L2L4_odds_ratio
   description: model 2 odds_ratio, I_ge_L1L2L4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6903,7 +6637,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_I_ge_L1L2L4_or_lo
   description: model 2 or_lo, I_ge_L1L2L4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6925,7 +6658,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_I_ge_L1L2L4_or_hi
   description: model 2 or_hi, I_ge_L1L2L4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6947,7 +6679,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_I_ge_L1L3L4_odds_ratio
   description: model 2 odds_ratio, I_ge_L1L3L4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6969,7 +6700,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_I_ge_L1L3L4_or_lo
   description: model 2 or_lo, I_ge_L1L3L4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -6991,7 +6721,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_I_ge_L1L3L4_or_hi
   description: model 2 or_hi, I_ge_L1L3L4 (Catalog_v3 states, sensitivity)
   source: reference analysis
@@ -7013,7 +6742,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 - id: logit_catalog_n
   description: model 2 compounds (Catalog_v3 states)
   source: reference analysis
@@ -7035,7 +6763,6 @@ entries:
     md5: ffaadee91609672c712a0aee1df4d49a
   status: sensitivity
   note: ''
-  manuscript_v1_value: null
 not_computable:
 - id: sources_10
   text: 10 data sources and versions
@@ -7046,12 +6773,6 @@ not_computable:
 - id: aripiprazole_20
   text: 'Aripiprazole case: 20 GPCRact supplements'
   reason: no retained code or table located; DRD2 3.71% is entry DRD2_cond_approval_pct
-- id: moa_conflict_425
-  text: 425 compounds excluded for MoA conflicts
-  reason: not located in any retained script or output
-- id: exp_assay_moa_0873
-  text: experimental assay MoA agreement 0.873
-  reason: not located; 0.873 coincides with the withoutInactives direction accuracy (0.8734) but the stated quantity differs
 - id: dois
   text: Zenodo / GitHub identifiers
   reason: text

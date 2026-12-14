@@ -95,13 +95,6 @@ def test_retired_values_only_where_flagged():
             assert e["status"] in ("informational", "retired_value_origin"), e["id"]
 
 
-def test_discrepancies_documented():
-    """Entries that differ from the submitted manuscript carry the manuscript value."""
-    for e in ENTRIES:
-        if e["status"] == "differs_from_v1":
-            assert e["manuscript_v1_value"] is not None and e["manuscript_v1_value"] != e["value"], e["id"]
-
-
 def _test_input_md5(name, md5):
     path = C.resolve_name(name)
     if not os.path.exists(path):
@@ -140,7 +133,7 @@ def main():
     """Minimal runner used when pytest is unavailable; returns the number of failures."""
     _FALLBACK.append(True)
     fails = skips = 0
-    for fn in (test_yaml_ids_unique, test_retired_values_only_where_flagged, test_discrepancies_documented):
+    for fn in (test_yaml_ids_unique, test_retired_values_only_where_flagged):
         try:
             fn()
             print("PASS", fn.__name__)

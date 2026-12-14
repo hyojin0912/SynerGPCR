@@ -1,7 +1,7 @@
 """Build repro/reproduce.yaml: one entry per manuscript number, and verify every entry against the saved outputs.
 
 Each entry records: id, description, source (where the number is stated), value (the value to be reproduced:
-the published value of the submitted manuscript, an earlier reference output or the
+the published value of the manuscript, an earlier reference output or the
 released table, see `value_origin`), input files with md5, the script (repro/rN_*.py), the output file and the
 selector (query, column, reduce) that returns the number, and the status.
 
@@ -36,13 +36,13 @@ ENTRIES = []
 
 
 def add(id_, desc, value, script, stem, query, column, reduce="value", kind="count", decimals=None,
-        source="published value", origin="manuscript", status="reproduced", inputs=None, note="", v1=None, scale=1.0):
+        source="published value", origin="manuscript", status="reproduced", inputs=None, note="", scale=1.0):
     """Append one entry."""
     ENTRIES.append(dict(id=id_, description=desc, source=source, value=value, value_origin=origin, kind=kind,
                         decimals=decimals, script="repro/" + SCRIPT[script], output_file="%s.csv" % stem,
                         selector=dict(query=query, column=column, reduce=reduce, scale=scale),
                         inputs=inputs if inputs is not None else INPUTS.get(script, []), status=status,
-                        note=note, manuscript_v1_value=v1))
+                        note=note))
 
 
 def r8(id_, desc, value, kind="count", decimals=None, **kw):
@@ -197,13 +197,12 @@ def benchmark_entries():
     dep = {"L2": "L2_v2_clinical/predictions_test.csv", "L3": "L3_v1_clinical_egnn/predictions_test.csv"}
     abl = "L2_v2_clinical/ablation/withoutInactives/predictions_test.csv"
     ins = lambda f: [C.RESULTS + f]
-    for lay, v1, v, n in (("L2", 0.875, 0.882, 395), ("L3", 0.834, 0.833, 83)):
+    for lay, v, n in (("L2", 0.882, 395), ("L3", 0.833, 83)):
         q = "file == %r" % dep[lay]
         add("fig3_n_" + lay, "held-out n, %s" % lay, n, "r4", M, q, "n_label12", source="published value", inputs=ins(dep[lay]))
         add("fig3_bacc_" + lay, "direction BACC of the deployed %s model (3 dp)" % lay, v, "r4", M, q, "dir_bacc_3dp", kind="ratio",
-            decimals=3, status="differs_from_v1", v1=v1, inputs=ins(dep[lay]), source="reference analysis",
-            note="manuscript v1 states %s; the deployed model gives %s" % (v1, v))
-    add("fig3_bacc_L2_withoutInactives", "direction BACC of the withoutInactives ablation (source of the v1 0.875)", 0.875, "r4", M,
+            decimals=3, inputs=ins(dep[lay]), source="reference analysis")
+    add("fig3_bacc_L2_withoutInactives", "direction BACC of the withoutInactives ablation (not the deployed model)", 0.875, "r4", M,
         "file == %r" % abl, "dir_bacc_3dp", kind="ratio", decimals=3, inputs=ins(abl), source="reference analysis",
         note="not the deployed model; denovo predictions match it for 53.7% of pairs")
     for lay, acc, c3, nb in (("L2", 0.868, 0.656, 280), ("L3", 0.819, 0.422, 38)):
@@ -293,8 +292,6 @@ def non_computable():
         dict(id="raw_records_1753921", text="1,753,921 original records", reason="record definition unresolved : the Master has "
              "1,727,197 de-duplicated tuples"),
         dict(id="aripiprazole_20", text="Aripiprazole case: 20 GPCRact supplements", reason="no retained code or table located; DRD2 3.71% is entry DRD2_cond_approval_pct"),
-        dict(id="moa_conflict_425", text="425 compounds excluded for MoA conflicts", reason="not located in any retained script or output"),
-        dict(id="exp_assay_moa_0873", text="experimental assay MoA agreement 0.873", reason="not located; 0.873 coincides with the withoutInactives direction accuracy (0.8734) but the stated quantity differs"),
         dict(id="dois", text="Zenodo / GitHub identifiers", reason="text"),
     ]
 
@@ -340,8 +337,7 @@ def main():
     C.save_csv(check, "reproduce_check.csv")
     add_md5(ENTRIES)
     doc = dict(meta=dict(generated=str(datetime.date.today()), python="3.9",
-                         note="value = value to reproduce; value_origin says where it comes from; manuscript_v1_value is set only where "
-                              "the reproduced value differs from the submitted manuscript"),
+                         note="value = value to reproduce; value_origin says where it comes from"),
                entries=ENTRIES, not_computable=non_computable())
     with open(C.OUT + "reproduce.yaml", "w") as fh:
         yaml.safe_dump(doc, fh, sort_keys=False, allow_unicode=True, width=120)
