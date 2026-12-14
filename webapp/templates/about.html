@@ -30,8 +30,8 @@
 
   <p class="lead" style="font-size:0.95rem;color:var(--sg-mid);line-height:1.75;">
     SynerGPCR is an AI-augmented GPCR assay-chain database
-    linking multi-layer functional evidence to clinical
-    translatability. It integrates 1,753,921 assay records
+    linking assay-chain completeness to clinical approval.
+    It integrates 1,753,921 assay records
     from 10 public sources into a mechanistically ordered
     chain of four assay types, covering
     <strong><span id="about-n-cpd">—</span></strong> compounds across
@@ -40,17 +40,17 @@
   </p>
 
   <p style="font-size:0.88rem;color:var(--sg-mid);line-height:1.75;">
-    Assay-chain depth is synergistically predictive of
+    Assay-chain completeness is synergistically associated with
     clinical approval. Any single assay layer alone
     corresponds to clinical approval rates below 1%,
     whereas compounds confirmed active across all four
     experimental layers achieve 16.2% — a Bliss Synergy
     Index of 13.45 relative to the expectation under
-    layer independence. Yet only 228 compounds are fully
-    characterised experimentally; GPCRact AI predictions
-    supply missing L2 or L3 states for
-    <strong><span id="about-n-candidates">—</span></strong>
-    AI-augmented synergy candidates.
+    layer independence. Yet only 228 compounds show experimentally
+    confirmed activity at all four layers; with GPCRact AI predictions
+    supplying missing L2 or L3 states, the number of compounds with
+    experimental or predicted activity at all four layers rises to
+    <strong>1,022</strong>.
   </p>
 </section>
 
@@ -171,9 +171,9 @@
   <h5 class="fw-600 mt-4 mb-3" style="color:#1E293B;">Bliss Synergy Index (SI)</h5>
 
   <p style="font-size:0.88rem;color:var(--sg-mid);line-height:1.75;">
-    The clinical translatability of each chain pattern is
-    quantified by the Bliss Synergy Index (SI), which
-    measures how much the observed clinical approval rate
+    The strength of association between each chain pattern and
+    clinical approval is quantified by the Bliss Synergy Index
+    (SI), which measures how much the observed clinical approval rate
     exceeds the rate expected if the layers contributed
     independently:
   </p>
@@ -192,7 +192,7 @@
   </p>
 
   <div class="about-si-box mb-3" id="si-example">
-    <strong>Worked example: L1 + L2 + L4 pattern</strong><br>
+    <strong>Worked example: ≥ L1 + L2 + L4 pattern</strong><br>
     <code>P(L1 only) = 109 / 65,755 = 0.17%</code><br>
     <code>P(L2 only) = 77 / 36,546 = 0.21%</code><br>
     <code>P(L4 only) = 169 / 59,592 = 0.28%</code><br>
@@ -207,9 +207,9 @@
     L2 and L3 are not statistically independent
     (Fisher OR = 9.24, p ≈ 0), which violates the Bliss
     independence assumption. Primary quantitative claims
-    use single-AI-layer panels (L1+L2+L4 and L1+L3+L4)
-    where the two assay layers in each panel are
-    biologically independent.
+    use single-AI-layer panels (≥ L1+L2+L4 and ≥ L1+L3+L4), each
+    requiring only one of the two mutually dependent layers (L2,
+    L3) to be active while the other is unconstrained.
   </p>
 
   <p style="font-size:0.88rem;color:var(--sg-mid);line-height:1.7;">
@@ -233,7 +233,7 @@
     The majority of binding-confirmed compounds lack
     downstream functional data: 78.5% of approved drugs
     have no G-protein coupling record and 96.2% lack
-    β-arrestin data, making chain-based translatability
+    β-arrestin data, making chain-based completeness
     assessment impossible from experimental data alone.
     To close these gaps, SynerGPCR integrates GPCRact,
     a structure-based E(n)-equivariant graph neural network
@@ -244,13 +244,14 @@
   </p>
 
   <p style="font-size:0.88rem;color:var(--sg-mid);line-height:1.75;">
-    GPCRact achieves balanced accuracies of 0.875 (L2,
-    n = 395 approved drugs) and 0.834 (L3, n = 83 approved
-    drugs) on held-out clinical test sets. When incomplete
-    experimental chains are filled with high-confidence
-    GPCRact predictions, the reconstructed profiles recover
-    approximately 79% of the synergy measured on the fully
-    experimental benchmark at both signalling layers.
+    GPCRact achieves balanced accuracies (over agonist/antagonist
+    direction calls) of 0.882 (L2, n = 395 approved drugs) and
+    0.833 (L3, n = 83 approved drugs) on held-out clinical test
+    sets. When incomplete experimental chains are filled with
+    high-confidence GPCRact predictions, the reconstructed
+    profiles recover approximately 79% of the synergy ceiling
+    measured on the experimentally-confirmed-plus-AI-completed
+    compound pool at both signalling layers.
   </p>
 
   <p style="font-size:0.88rem;color:var(--sg-mid);line-height:1.75;">
@@ -294,7 +295,7 @@
         <span class="about-stat-val">1,753,921</span>
       </li>
       <li class="list-group-item d-flex justify-content-between align-items-center">
-        <span class="about-stat-label">AI-augmented synergy candidates
+        <span class="about-stat-label">AI-enabled synergy candidates
           <span class="sg-ai-tag sg-ai-tag--warning" style="font-size:0.7rem;vertical-align:middle;">[AI]</span>
         </span>
         <span class="about-stat-val" id="stat-n-candidates">—</span>
@@ -341,7 +342,8 @@
       <a href="https://www.bindingdb.org/" target="_blank"
          rel="noopener">BindingDB</a> supply raw bioactivity data;
       SynerGPCR organises these into mechanistically ordered
-      chains and quantifies their clinical translatability.
+      chains and quantifies their association with clinical
+      approval.
     </div>
   </div>
 </section>

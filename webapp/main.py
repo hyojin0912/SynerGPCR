@@ -332,9 +332,44 @@ app = FastAPI(title="SynerGPCR", lifespan=lifespan)
 # ── 5. Static files ─────────────────────────────────────────────────────────────
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
+# ── 5b. Root-level icon fallbacks ──────────────────────────────────────────────
+# Browsers, iOS and crawlers request these at the site root regardless of <link> tags.
+_ICON_DIR = Path(__file__).resolve().parent / "static" / "img"
+_ROOT_ICONS = {
+    "/favicon.ico": ("favicon.ico", "image/x-icon"),
+    "/apple-touch-icon.png": ("apple-touch-icon.png", "image/png"),
+    "/apple-touch-icon-precomposed.png": ("apple-touch-icon.png", "image/png"),
+}
+
+
+def _make_icon_route(filename: str, media_type: str):
+    """Build a GET/HEAD handler that serves one icon file from static/img."""
+    async def _serve_icon() -> FileResponse:
+        fpath = _ICON_DIR / filename
+        if not fpath.is_file():
+            raise HTTPException(status_code=404, detail="Icon not found")
+        return FileResponse(
+            path=str(fpath),
+            media_type=media_type,
+            headers={"Cache-Control": "public, max-age=604800"},
+        )
+    return _serve_icon
+
+
+for _icon_path, (_icon_file, _icon_type) in _ROOT_ICONS.items():
+    # GET and HEAD explicitly: FastAPI's @app.get does not answer HEAD (curl -I → 405).
+    app.add_api_route(
+        _icon_path,
+        _make_icon_route(_icon_file, _icon_type),
+        methods=["GET", "HEAD"],
+        include_in_schema=False,
+    )
+
 # ── 6. Templates ────────────────────────────────────────────────────────────────
 templates = Jinja2Templates(directory="templates")
 templates.env.auto_reload = True
+# Cache-busting token for icon <link> tags — bump when any icon file changes.
+templates.env.globals["ICON_VERSION"] = "20261214b"
 
 from urllib.parse import quote as _url_quote
 templates.env.filters["urlencode"] = lambda s: _url_quote(str(s or ""), safe="")

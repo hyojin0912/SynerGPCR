@@ -5,14 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% block title %}SynerGPCR{% endblock %}</title>
 
-  <link rel="icon" type="image/x-icon"
-        href="{{ url_for('static', path='img/favicon.ico') }}">
+  <!-- Favicons — bump ICON_VERSION in main.py when icon files change -->
+  <link rel="icon" href="{{ url_for('static', path='img/favicon.ico') }}?v={{ ICON_VERSION }}" sizes="any">
   <link rel="icon" type="image/svg+xml"
-        href="{{ url_for('static', path='img/favicon.svg') }}">
+        href="{{ url_for('static', path='img/favicon.svg') }}?v={{ ICON_VERSION }}">
   <link rel="icon" type="image/png" sizes="32x32"
-        href="{{ url_for('static', path='img/favicon-32x32.png') }}">
+        href="{{ url_for('static', path='img/favicon-32x32.png') }}?v={{ ICON_VERSION }}">
   <link rel="icon" type="image/png" sizes="16x16"
-        href="{{ url_for('static', path='img/favicon-16x16.png') }}">
+        href="{{ url_for('static', path='img/favicon-16x16.png') }}?v={{ ICON_VERSION }}">
+  <link rel="apple-touch-icon" sizes="180x180"
+        href="{{ url_for('static', path='img/apple-touch-icon.png') }}?v={{ ICON_VERSION }}">
 
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,6 +101,12 @@
 
   <!-- ── Footer ─────────────────────────────────────────────────────────── -->
   <footer class="sg-footer">
+    <div class="d-flex flex-wrap justify-content-center gap-3 mb-2" style="font-size:0.82rem;">
+      <a href="https://github.com/hyojin0912/SynerGPCR" target="_blank" rel="noopener">Source code (GitHub) &#x2197;</a>
+      <a href="https://doi.org/10.5281/zenodo.21943761" target="_blank" rel="noopener">Data archive (Zenodo) &#x2197;</a>
+      <a href="https://github.com/hyojin0912/HJ-GPCRact" target="_blank" rel="noopener">GPCRact (GitHub) &#x2197;</a>
+      <a href="https://academic.oup.com/bib/article/27/1/bbaf719/8426121" target="_blank" rel="noopener">GPCRact paper &#x2197;</a>
+    </div>
     <small>SynerGPCR — Synergistic Bioinformatics Lab, KAIST | 2026</small>
   </footer>
 

@@ -60,7 +60,7 @@
           <div class="sg-stat-icon" style="color:#3B82F6;">&#9684;</div>
           <div class="sg-stat-number">{{ "{:,}".format(stats.n_assay_compounds) }}</div>
           <div class="sg-stat-label">Compounds with assay records</div>
-          <div style="font-size:0.82rem;color:#94A3B8;margin-top:0.25rem;">{{ "{:,}".format(stats.n_candidates) }} AI-prioritised synergy candidates</div>
+          <div style="font-size:0.82rem;color:#94A3B8;margin-top:0.25rem;">{{ "{:,}".format(stats.n_candidates) }} AI-enabled synergy candidates</div>
         </div>
       </div>
     </a>
@@ -156,10 +156,10 @@
 </div>
 
 {# ════════════════════════════════════════════════════════════════════
-   ROW 2 — Assay Chain Depth and Clinical Approval Synergy
+   ROW 2 — Assay Chain Completeness and Clinical Approval Synergy
 ════════════════════════════════════════════════════════════════════ #}
 <h5 class="fw-600 mb-3" style="font-size:1rem;color:#64748B;letter-spacing:.03em;">
-  Assay Chain Depth and Clinical Approval Synergy
+  Assay Chain Completeness and Clinical Approval Synergy
 </h5>
 
 <div class="row g-4 mb-4">
@@ -233,14 +233,15 @@
       <div class="card-header sg-card-header">Assay Chain Completion via AI Prediction</div>
       <div class="card-body p-3 d-flex flex-column">
         <figure class="mb-0 flex-grow-1 d-flex flex-column">
-          <img src="{{ url_for('static', path='figures/fig_gpcract_3point_v2.png?v=2') }}"
+          <img src="{{ url_for('static', path='figures/fig_gpcract_3point_v2.png?v=3') }}"
                style="max-width:100%;height:auto;border-radius:4px;flex:1;object-fit:contain;cursor:zoom-in;"
                loading="lazy"
                alt="GPCRact AI completion recovers ~79% of experimental synergy ceiling"
                onclick="document.getElementById('fig-modal-img').src=this.src;new bootstrap.Modal(document.getElementById('fig-modal')).show();">
           <figcaption class="mt-2" style="font-size:0.8rem;color:#475569;">
             AI completion recovers 79.7% (L2) and 79.6% (L3) of the
-            experimental synergy ceiling.
+            synergy ceiling measured on the experimentally-confirmed-plus-
+            AI-completed compound pool.
           </figcaption>
         </figure>
       </div>
@@ -260,10 +261,10 @@
               (a) G-Protein Coupling (L2)
             </p>
             <figure class="mb-0">
-              <img src="{{ url_for('static', path='figures/fig_gpcract_cm_L2.png') }}"
+              <img src="{{ url_for('static', path='figures/fig_gpcract_cm_L2.png') }}?v=2"
                    style="max-width:100%;height:auto;border-radius:4px;cursor:zoom-in;"
                    loading="lazy"
-                   alt="GPCRact L2 confusion matrix — BACC = 0.875"
+                   alt="GPCRact L2 confusion matrix — BACC = 0.882"
                    onclick="document.getElementById('fig-modal-img').src=this.src;
                             new bootstrap.Modal(
                               document.getElementById('fig-modal')).show();">
@@ -274,10 +275,10 @@
               (b) β-Arrestin Recruitment (L3)
             </p>
             <figure class="mb-0">
-              <img src="{{ url_for('static', path='figures/fig_gpcract_cm_L3.png') }}"
+              <img src="{{ url_for('static', path='figures/fig_gpcract_cm_L3.png') }}?v=2"
                    style="max-width:100%;height:auto;border-radius:4px;cursor:zoom-in;"
                    loading="lazy"
-                   alt="GPCRact L3 confusion matrix — BACC = 0.834"
+                   alt="GPCRact L3 confusion matrix — BACC = 0.833"
                    onclick="document.getElementById('fig-modal-img').src=this.src;
                             new bootstrap.Modal(
                               document.getElementById('fig-modal')).show();">
@@ -285,8 +286,9 @@
           </div>
         </div>
         <p class="text-muted mt-2 mb-0" style="font-size:0.8rem;text-align:center;">
-          GPCRact mode-of-action prediction: Balanced Accuracy = 0.875
-          for G-Protein Coupling (L2) and 0.834 for β-Arrestin
+          GPCRact mode-of-action prediction: Balanced Accuracy
+          (agonist/antagonist direction calls) = 0.882
+          for G-Protein Coupling (L2) and 0.833 for β-Arrestin
           Recruitment (L3), evaluated on held-out approved drugs.
         </p>
       </div>
@@ -336,6 +338,11 @@
 
   const SINGLE_LAYERS = ['L1_only', 'L2_only', 'L3_only', 'L4_only'];
 
+  function displayPattern(pattern) {
+    if (SINGLE_LAYERS.includes(pattern) || pattern === 'Full_chain') return pattern;
+    return '≥ ' + pattern;
+  }
+
   function getBarColor(pattern) {
     if (SINGLE_LAYERS.includes(pattern)) return '#94A3B8';
     if (pattern === 'Full_chain') return '#1D4ED8';
@@ -357,7 +364,7 @@
         return sa - sb;
       });
 
-      const labels = rows.map(r => r.chain_pattern);
+      const labels = rows.map(r => displayPattern(r.chain_pattern));
       const siVals = rows.map(r => parseFloat(r.bliss_SI) || 0);
       const colors = rows.map(r => getBarColor(r.chain_pattern));
 
@@ -392,7 +399,7 @@
               callbacks: {
                 title: function (items) {
                   const idx = items[0].dataIndex;
-                  return rows[idx].chain_pattern;
+                  return displayPattern(rows[idx].chain_pattern);
                 },
                 label: function (item) {
                   const r = rows[item.dataIndex];
